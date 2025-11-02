@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dreamz — Producer Portfolio</title>
+    <meta name="description" content="Dreamz — Hip-hop producer. Beats, services, portfolio, and contact." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+      :root{
+        --accent: #0f172a;
+        --muted:#6b7280;
+        --brand:#111827;
+        --card:#ffffff;
+        --glass: rgba(255,255,255,0.65);
+      }
+      *{box-sizing:border-box}
+      body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial; margin:0; color:var(--brand); background: linear-gradient(180deg,#f7fafc 0%, #ffffff 100%);}
+      a{color:inherit}
+      .container{max-width:1100px;margin:0 auto;padding:28px}
+      header{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+      .logo{display:flex;gap:12px;align-items:center}
+      .logo-mark{width:48px;height:48px;border-radius:8px;background:#111827;color:#fff;display:grid;place-items:center;font-weight:700}
+      nav a{margin-left:18px;text-decoration:none;color:var(--accent);font-weight:600}
+      .hero{display:grid;grid-template-columns:1fr 420px;gap:32px;align-items:center;padding:48px 0}
+      .hero h1{font-size:40px;margin:0 0 12px}
+      .hero p{margin:0;color:var(--muted);line-height:1.6}
+      .cta{margin-top:20px;display:flex;gap:12px}
+      .btn{padding:12px 18px;border-radius:10px;border:0;cursor:pointer;font-weight:600}
+      .btn-primary{background:#111827;color:#fff}
+      .btn-ghost{background:transparent;border:1px solid #e6e6e6}
+      .card{background:var(--card);border-radius:12px;padding:18px;box-shadow:0 6px 20px rgba(16,24,40,0.06)}
+      .beats-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+      .beat{padding:12px;border-radius:10px;background:var(--glass);backdrop-filter:blur(4px)}
+      .beat h3{margin:6px 0 0;font-size:16px}
+      .services{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}
+      .service{padding:18px;border-radius:10px;border:1px solid #f1f1f1}
+      section{padding:48px 0}
+      .about-grid{display:grid;grid-template-columns:240px 1fr;gap:18px;align-items:start}
+      .profile-pic{width:220px;height:220px;border-radius:12px;background:#e6e6e6;display:block}
+      form{display:grid;gap:12px}
+      input,textarea{padding:12px;border:1px solid #e5e7eb;border-radius:8px}
+      footer{padding:28px 0;color:var(--muted);font-size:14px}
+      .socials{display:flex;gap:12px}
+      .testimonials{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+      @media (max-width:900px){
+        .hero{grid-template-columns:1fr;}
+        .beats-grid{grid-template-columns:repeat(2,1fr)}
+        .services{grid-template-columns:1fr}
+        .testimonials{grid-template-columns:1fr}
+      }
+      @media (max-width:560px){
+        .beats-grid{grid-template-columns:1fr}
+      }
+    </style>
+  </head>
+  <body>
+    <header class="container">
+      <div class="logo">
+        <div class="logo-mark">D</div>
+        <div>
+          <div style="font-weight:700">Dreamz</div>
+          <div style="font-size:12px;color:var(--muted)">beats & production</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#beats">Beats</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <div>
+          <h1>Clean, professional hip‑hop production that elevates your sound.</h1>
+          <p>I’m Dreamz — a music producer who crafts custom instrumentals, mixes, and masters for artists who want modern, radio-ready tracks. I combine musicality with precise engineering so your songs hit hard while sounding polished across streaming platforms.</p>
+
+          <div class="cta">
+            <a class="btn btn-primary" href="#contact">Book a Session</a>
+            <a class="btn btn-ghost" href="#beats">Listen to Beats</a>
+          </div>
+
+          <div style="margin-top:22px;color:var(--muted);font-size:13px">Quick links: <a href="#services">Services</a> • <a href="#contact">Contact</a> • <a href="#testimonials">Credits</a></div>
+        </div>
+
+        <aside class="card">
+          <div style="font-size:14px;font-weight:700">Latest Releases</div>
+          <!-- Replace these iframe src values with your SoundCloud/Spotify embed links -->
+          <div style="margin-top:12px">
+            <div style="margin-bottom:10px">
+              <div style="font-weight:600">Track: Midnight Drive</div>
+              <audio controls style="width:100%">
+                <source src="/audio/sample1.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+              </audio>
+            </div>
+            <div>
+              <div style="font-weight:600">Track: City Lights</div>
+              <audio controls style="width:100%">
+                <source src="/audio/sample2.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+              </audio>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section id="beats">
+        <h2 style="margin:0">Beats & Portfolio</h2>
+        <p style="color:var(--muted);margin-top:8px">A selection of instrumentals and full productions. Click play to preview. For licensing and stems, visit the contact section.</p>
+
+        <div class="beats-grid" style="margin-top:18px">
+          <div class="beat card">
+            <div style="font-size:13px;color:var(--muted)">Trap / Melodic</div>
+            <h3>Beat — "Neon Nights"</h3>
+            <audio controls style="width:100%"><source src="/audio/beat1.mp3" type="audio/mpeg"></audio>
+          </div>
+
+          <div class="beat card">
+            <div style="font-size:13px;color:var(--muted)">Boom‑Bap</div>
+            <h3>Beat — "Back Alley"</h3>
+            <audio controls style="width:100%"><source src="/audio/beat2.mp3" type="audio/mpeg"></audio>
+          </div>
+
+          <div class="beat card">
+            <div style="font-size:13px;color:var(--muted)">Lo‑Fi / Chill</div>
+            <h3>Beat — "Sunday Loops"</h3>
+            <audio controls style="width:100%"><source src="/audio/beat3.mp3" type="audio/mpeg"></audio>
+          </div>
+        </div>
+
+        <div style="margin-top:14px;text-align:center">
+          <a class="btn btn-primary" href="#contact">Request Licensing & Pricing</a>
+        </div>
+      </section>
+
+      <section id="services">
+        <h2 style="margin:0">Services</h2>
+        <p style="color:var(--muted);margin-top:8px">Custom packages tailored to artists and labels.</p>
+
+        <div class="services">
+          <div class="service card">
+            <h3>Custom Beat Production</h3>
+            <p style="color:var(--muted)">Full bespoke instrumentals built around your vocal demos or artist brief. Revisions included.</p>
+            <ul style="margin:8px 0 0;padding-left:18px;color:var(--muted)">
+              <li>Instrumentation & arrangement</li>
+              <li>Stems delivered (wav)</li>
+            </ul>
+          </div>
+
+          <div class="service card">
+            <h3>Mixing & Mastering</h3>
+            <p style="color:var(--muted)">Professional mixing and mastering for singles, EPs, and albums so your music sounds consistent across platforms.</p>
+            <ul style="margin:8px 0 0;padding-left:18px;color:var(--muted)">
+              <li>Reference-based mixing</li>
+              <li>Master delivered for streaming and radio</li>
+            </ul>
+          </div>
+
+          <div class="service card">
+            <h3>Song Arrangement & Sound Design</h3>
+            <p style="color:var(--muted)">Polish arrangements, transitions, and custom sound design to make your track stand out.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="about">
+        <h2 style="margin:0">About</h2>
+        <div class="about-grid" style="margin-top:12px">
+          <img class="profile-pic" src="/images/profile.jpg" alt="Dreamz profile photo"/>
+          <div>
+            <p style="color:var(--muted);margin-top:0">I’m Dreamz — a producer focusing on hip‑hop and related genres. Over the past five years I’ve produced 300+ records for independent artists, combining modern sound design with classic songcraft. I bring experience in beatmaking, vocal production, mixing, and artist collaboration.</p>
+
+            <p style="margin-top:8px">Credits include features with independent artists, placements on local radio, and several catalog releases. I offer both remote and in‑studio production services; happy to adapt to your workflow.</p>
+
+            <div style="margin-top:12px;display:flex;gap:8px">
+              <a class="btn btn-ghost" href="https://instagram.com/proddreamz" target="_blank">Instagram</a>
+              <a class="btn btn-ghost" href="#beats">Portfolio</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="testimonials">
+        <h2 style="margin:0">Testimonials & Credits</h2>
+        <p style="color:var(--muted);margin-top:8px">What artists and collaborators say.</p>
+
+        <div class="testimonials" style="margin-top:12px">
+          <div class="card">
+            <div style="font-weight:700">Artist: Jay Nova</div>
+            <div style="color:var(--muted);margin-top:6px">"Dreamz delivered exactly the vibe I needed — professional, fast, and talented. My single got over 50k streams in the first month."</div>
+          </div>
+
+          <div class="card">
+            <div style="font-weight:700">Label: Eastside Collective</div>
+            <div style="color:var(--muted);margin-top:6px">"Solid production and communication. We keep coming back for more beats and mixing work."</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2 style="margin:0">Contact & Booking</h2>
+        <p style="color:var(--muted);margin-top:8px">Interested in working together? Send a message with your project details, links to vocal demos, and what you need. Typical response time: 24–72 hours.</p>
+
+        <div style="margin-top:12px;display:grid;grid-template-columns:1fr 360px;gap:18px;align-items:start">
+          <div class="card">
+            <form action="mailto:youremail@example.com" method="post" enctype="text/plain">
+              <input type="text" name="name" placeholder="Your name" required />
+              <input type="email" name="email" placeholder="Your email" required />
+              <input type="text" name="project" placeholder="Project type (single/EP/album)" />
+              <textarea name="message" rows="6" placeholder="Tell me about your project, links to demos, and timeline" required></textarea>
+              <div style="display:flex;gap:8px;margin-top:8px">
+                <button class="btn btn-primary" type="submit">Send Message</button>
+                <a class="btn btn-ghost" href="mailto:youremail@example.com">Email Directly</a>
+              </div>
+            </form>
+          </div>
+
+          <aside class="card">
+            <div style="font-weight:700">Contact Info</div>
+            <div style="color:var(--muted);margin-top:8px">Email: youremail@example.com</div>
+            <div style="color:var(--muted);margin-top:4px">Phone: (xxx) xxx-xxxx</div>
+            <div style="color:var(--muted);margin-top:12px">Follow:</div>
+            <div class="socials" style="margin-top:8px">
+              <a href="https://instagram.com/proddreamz" target="_blank">Instagram</a>
+              <a href="#">SoundCloud</a>
+              <a href="#">YouTube</a>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <footer>
+        <div style="display:flex;justify-content:space-between;align-items:center">
+          <div>© <strong>Dreamz</strong> • All rights reserved</div>
+          <div style="color:var(--muted)">Built for producers • Portfolio template</div>
+        </div>
+      </footer>
+
+    </main>
+  </body>
+</html>
